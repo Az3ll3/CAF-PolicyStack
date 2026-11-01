@@ -23,7 +23,6 @@
 - WAN is treated as untrusted (`security-level 0`)
 - LAN is treated as trusted (`security-level 100`)
 - LAN hosts use the ASA Inside interface as their default gateway
-- Test hosts exist on **both** sides so ICMP can be proven, not guessed
 - Addressing is shown in the topology diagram and in the ASA config snippet
 
 ---
@@ -32,7 +31,7 @@
 
 1. **Lab deployment**: ASA, WAN gateway, WAN test PC, and three LAN hosts in EVE-NG
 2. **ASA initialization**:  interfaces enabled
-3. **Zone identity**: `nameif Outside` / `nameif Inside` so later policy has a real security model to attach to
+3. **Zone identity**: `nameif Outside` / `nameif Inside`
 4. **Security levels**: 100 (Inside) vs 0 (Outside). This is the ASA’s default trust model before any ACL work
 5. **Host addressing**: static IPv4 on all test nodes; LAN default gateway points at the firewall
 
