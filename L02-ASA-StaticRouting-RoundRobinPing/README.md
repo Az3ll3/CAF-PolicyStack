@@ -62,6 +62,6 @@
 
 ## Takeaway
 
-Routing and policy were verified on the ASA itself, not just by ping success. The routing table confirms the path and the ACL hit counter confirms live traffic matching the rule.
+Routing and policy were verified on the ASA itself. The routing table confirms the path and the ACL hit counter confirms live traffic matching the rule.
 
 **Next:** L03, dynamic routing on the ASA
