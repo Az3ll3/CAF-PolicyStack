@@ -10,7 +10,7 @@
 
 ## Topology
 
-| **ASA CLI** | **LAN Host** |
+| **LAN Host** | **ASA CLI** |
 | --- | --- |
 | ![LAN ping tests](LAN-ping.png) | ![ASA ping tests](ASA-ping.png) |
 
