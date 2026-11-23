@@ -107,6 +107,10 @@ SW-DMZ01 hosts DMZ-WEB and DMZ-DNS behind both firewalls. The public address rea
 
 ![MPF HTTP inspection](evidence/img/p12-mpf-http.png)
 
+**Syslog exception.** `packet-tracer` from DMZ-WEB to SRV-LOG01 on UDP 514 passes the DMZ ACL and ends in `allow`. Together with the drop above, this shows DMZ-to-LAN is denied everywhere except logging.
+
+![packet-tracer syslog allow](evidence/img/p15-dmz-syslog-allow.png)
+
 ---
 
 ## Security policy
@@ -146,7 +150,7 @@ The full rule set, the business reason for each rule, and a screenshot proving e
 
 - **The cost of the design:** multiple-context mode removes threat detection, dynamic routing and VPN on the ASA.
 
-Problems i faced and solved during the build are documented in [`Troubleshooting.md`](evidence/Troubleshooting.md).
+Problems i faced and solved during the build are documented in [`Troubleshooting.md`](evidence/troubleshooting.md).
 
 ## Files
 
