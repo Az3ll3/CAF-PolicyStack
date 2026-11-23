@@ -10,7 +10,7 @@
 
 ![Network design](network-design/network-design.png)
 
-Fictional 150-user company: wired and Wi-Fi, two ISP links, a firewall pair, and a DMZ publishing a web and a DNS server.
+150-user company: wired and Wi-Fi, two ISP links, a firewall pair, and a DMZ publishing a web and a DNS server.
 
 ---
 
