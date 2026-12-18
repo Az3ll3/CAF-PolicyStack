@@ -16,7 +16,7 @@
 
 ## Design intent
 
-- **No idle firewall.** Two contexts, one per lane. CTX-DSW01 is active on FW-ASA01, CTX-DSW02 is active on FW-ASA02. If a box dies, the survivor carries both.
+- **No idle firewall** Two contexts, one per lane. CTX-DSW01 is active on FW-ASA01, CTX-DSW02 is active on FW-ASA02. If a box dies, the survivor carries both.
 - **Two lanes, aligned end to end.** For each lane, the STP root, the VRRP master, the transit VLAN (900 / 901) and the firewall context are all on the same side. User traffic never crosses Po1 on its way out until unless one is dead.
 - **Policy lives where the traffic is seen.** VLAN-to-VLAN rules are SVI ACLs on the DSWs. The ASA only sees Internet, DMZ and published-service traffic.
 - **The DMZ can't become a doorway.** A compromised DMZ host can reach DNS, HTTPS updates and syslog, and nothing inside LAN.
@@ -39,7 +39,7 @@ LACP bundles to both DSWs from every access switch, one MST instance per lane, V
 
 ![MST roots](evidence/img/p02-mst-root.png)
 
-**MST on the access layer.** Each access switch forwards on its home uplink and keeps the other as a blocked alternate, so every lane has one active path to the ASA pair.
+**MST on the access layer** Each access switch forwards on its home uplink and keeps the other as a blocked alternate, so every lane has one active path to the ASA pair
 
 ![MST on ASW](evidence/img/p03-mst-on-access-layer.png)
 
